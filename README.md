@@ -86,6 +86,15 @@ Add to `~/.codeium/windsurf/mcp_config.json`:
 }
 ```
 
+### Try on Glama
+
+VideoNote MCP is listed on **[Glama](https://glama.ai/mcp/servers/JayFang1993/videonote-mcp)**. There you can try the server before you install it:
+
+- browse the server's tools and check its quality score
+- test the server online with the [Glama MCP Inspector](https://glama.ai/mcp/inspector)
+
+[![videonote-mcp on Glama](https://glama.ai/mcp/servers/JayFang1993/videonote-mcp/badge)](https://glama.ai/mcp/servers/JayFang1993/videonote-mcp)
+
 ### Any other MCP client
 
 Run `npx -y videonote-mcp` as a **stdio** server. A [`smithery.yaml`](./smithery.yaml) is included for Smithery.
