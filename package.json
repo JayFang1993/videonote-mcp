@@ -1,0 +1,59 @@
+{
+  "name": "videonote-mcp",
+  "version": "0.1.0",
+  "description": "Official MCP server, CLI & Agent Skill for VideoNote (vidtonote.com) — turn YouTube, Bilibili, TikTok & X videos into timestamped AI notes, transcripts & mind maps. Zero API key required.",
+  "type": "module",
+  "license": "MIT",
+  "author": "JayFang1993",
+  "homepage": "https://vidtonote.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JayFang1993/videonote-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JayFang1993/videonote-mcp/issues"
+  },
+  "bin": {
+    "videonote-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "videonote",
+    "youtube",
+    "bilibili",
+    "tiktok",
+    "video-summarizer",
+    "transcript",
+    "ai-notes",
+    "mind-map",
+    "claude",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/postbuild.mjs",
+    "start": "node dist/cli.js",
+    "test": "npm run build && node test/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}

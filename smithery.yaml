@@ -1,0 +1,13 @@
+# Smithery configuration: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    # VideoNote MCP needs no API key or configuration.
+    type: object
+    properties: {}
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'videonote-mcp']
+    })
+  exampleConfig: {}
