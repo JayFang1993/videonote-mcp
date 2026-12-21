@@ -11,6 +11,8 @@ Turn YouTube, Bilibili, TikTok & X videos into timestamped AI notes, full transc
 [![MCP](https://img.shields.io/badge/MCP-stdio-blue.svg)](https://modelcontextprotocol.io)
 ![Zero API key](https://img.shields.io/badge/API%20key-not%20required-brightgreen.svg)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jayfang1993-videonote-mcp-d606d30a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jayfang1993-videonote-mcp-d606d30a)
+
 [Website](https://vidtonote.com/) · [Live showcase](https://vidtonote.com/cases) · [Sample note](https://vidtonote.com/video/alphafold-protein-folding-ai) · [Issues](https://github.com/JayFang1993/videonote-mcp/issues)
 
 </div>
