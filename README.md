@@ -171,6 +171,12 @@ npx @modelcontextprotocol/inspector node dist/cli.js
 - Network requests go **only** to `https://vidtonote.com` (public `/cases` and `/video/<slug>` pages).
 - `create_video_note_link` makes no network request. It validates the URL and builds a link.
 
+## Related Resources & Engineering Write-ups
+
+- [VideoNote Chrome extension (Chrome Web Store)](https://chromewebstore.google.com/detail/videonote-%E2%80%94-%E4%B8%80%E9%94%AE%E8%A7%86%E9%A2%91%E8%BD%AC-ai-%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%80%9D/nnehjobfdbgjkndkbdhhidbfedblhdnf)
+- [Engineering Write-up Part 1: How I built a bilingual AI video-to-notes & mind map workspace (Dev.to)](https://dev.to/tomato_llc_eec99f30056729/how-i-built-a-bilingual-ai-video-to-notes-mind-map-workspace-4f8)
+- [Engineering Write-up Part 2: How I built a zero-API-key MCP server + Chrome extension for AI video notes (Dev.to)](https://dev.to/tomato_llc_eec99f30056729/how-i-built-a-zero-api-key-mcp-server-chrome-extension-for-ai-video-notes-3cec)
+
 ## License
 
 [MIT](./LICENSE) © JayFang1993
